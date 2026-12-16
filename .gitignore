@@ -1,0 +1,4 @@
+bin/.ara128-bin
+.DS_Store
+__pycache__/
+.tmp/
