@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="ARA 128 — cartões de memória roxos com curva de esquecimento">
+  <rect width="192" height="192" rx="26" fill="#150826"/>
+  <rect x="44" y="34" width="104" height="124" rx="14" fill="#2e1065" stroke="#a78bfa" stroke-width="3" transform="rotate(-7 96 96)"/>
+  <rect x="44" y="34" width="104" height="124" rx="14" fill="#3b1470" stroke="#c4b5fd" stroke-width="3" transform="rotate(5 96 96)"/>
+  <path d="M 58 128 Q 82 62 104 84 T 140 70" fill="none" stroke="#a78bfa" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 58 128 Q 92 118 140 122" fill="none" stroke="#6d5a8f" stroke-width="4" stroke-dasharray="7 6" stroke-linecap="round"/>
+  <circle cx="104" cy="84" r="7" fill="#ede9fe"/>
+  <text x="96" y="66" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#ede9fe">?</text>
+</svg>

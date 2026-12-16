@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" role="img">
+<rect width="760" height="420" fill="#12081f"/>
+<text x="32" y="42" font-family="Georgia, serif" font-size="25" fill="#ede9fe">ARA 128 · curva de esquecimento da demonstração</text>
+<text x="32" y="68" font-family="monospace" font-size="13" fill="#c4b5fd">Vocabulário de viagem (baralho fictício de demonstração)</text>
+<text x="32" y="88" font-family="monospace" font-size="13" fill="#c4b5fd">8 cartões · fila de hoje 5 · índice de saúde 75/100 · 20 revisões em 30 dias</text>
+<line x1="80" y1="330.0" x2="700" y2="330.0" stroke="#a78bfa33"/>
+<text x="70" y="334.0" text-anchor="end" font-family="monospace" font-size="12" fill="#c4b5fd">0%</text>
+<line x1="80" y1="275.0" x2="700" y2="275.0" stroke="#a78bfa33"/>
+<text x="70" y="279.0" text-anchor="end" font-family="monospace" font-size="12" fill="#c4b5fd">25%</text>
+<line x1="80" y1="220.0" x2="700" y2="220.0" stroke="#a78bfa33"/>
+<text x="70" y="224.0" text-anchor="end" font-family="monospace" font-size="12" fill="#c4b5fd">50%</text>
+<line x1="80" y1="165.0" x2="700" y2="165.0" stroke="#a78bfa33"/>
+<text x="70" y="169.0" text-anchor="end" font-family="monospace" font-size="12" fill="#c4b5fd">75%</text>
+<line x1="80" y1="110.0" x2="700" y2="110.0" stroke="#a78bfa33"/>
+<text x="70" y="114.0" text-anchor="end" font-family="monospace" font-size="12" fill="#c4b5fd">100%</text>
+<text x="80.0" y="354" text-anchor="middle" font-family="monospace" font-size="12" fill="#c4b5fd">dia 0</text>
+<text x="224.7" y="354" text-anchor="middle" font-family="monospace" font-size="12" fill="#c4b5fd">dia 7</text>
+<text x="369.3" y="354" text-anchor="middle" font-family="monospace" font-size="12" fill="#c4b5fd">dia 14</text>
+<text x="514.0" y="354" text-anchor="middle" font-family="monospace" font-size="12" fill="#c4b5fd">dia 21</text>
+<text x="700.0" y="354" text-anchor="middle" font-family="monospace" font-size="12" fill="#c4b5fd">dia 30</text>
+<polyline points="80.0,125.6 100.7,131.8 121.3,137.5 142.0,142.8 183.3,152.2 224.7,160.8 286.7,171.6 369.3,183.5 514.0,199.8 700.0,214.9" fill="none" stroke="#6d5a8f" stroke-width="3" stroke-dasharray="6 5"/>
+<polyline points="80.0,121.9 100.7,128.0 121.3,133.8 142.0,139.0 183.3,148.7 224.7,157.3 286.7,168.1 369.3,165.7 514.0,167.2 700.0,165.0" fill="none" stroke="#a78bfa" stroke-width="4"/>
+<circle cx="80.0" cy="121.9" r="4" fill="#ede9fe"/>
+<circle cx="100.7" cy="128.0" r="4" fill="#ede9fe"/>
+<circle cx="121.3" cy="133.8" r="4" fill="#ede9fe"/>
+<circle cx="142.0" cy="139.0" r="4" fill="#ede9fe"/>
+<circle cx="183.3" cy="148.7" r="4" fill="#ede9fe"/>
+<circle cx="224.7" cy="157.3" r="4" fill="#ede9fe"/>
+<circle cx="286.7" cy="168.1" r="4" fill="#ede9fe"/>
+<circle cx="369.3" cy="165.7" r="4" fill="#ede9fe"/>
+<circle cx="514.0" cy="167.2" r="4" fill="#ede9fe"/>
+<circle cx="700.0" cy="165.0" r="4" fill="#ede9fe"/>
+<text x="80" y="376" font-family="monospace" font-size="13" fill="#a78bfa">— seguindo o plano de revisão espaçada</text>
+<text x="80" y="400" font-family="monospace" font-size="13" fill="#8f7fb8">- - sem revisar · modelo SM-2 + curva exponencial · offline · 127.0.0.1:1280</text>
+</svg>
